@@ -270,17 +270,16 @@ inferer.encode_adata(  # https://github.com/ArcInstitute/state
 <a id="citation"></a>
 ## 📖 Citation
 
-If MVCBench supports your research, please cite the **publicly available preprint** until the final journal record is published.
+If MVCBench supports your research, please cite our paper published in **Nature Communications**.
 
 ```bibtex
 @article{li2026mvcbench,
-  title   = {{MVCBench}: A Multimodal Benchmark for Drug-induced Virtual Cell Phenotypes},
-  author  = {Li, Bo and Wang, Qing and Wang, Shihang and Zhang, Bob and Peng, Yuzhong and Zeng, Pinxian and Liu, Chengliang and Li, Mengran and Tang, Ziyang and Yao, Xiaojun and Deng, Chuxia and Song, Qianqian},
-  journal = {bioRxiv},
+  title   = {{MVCBench}: a multimodal benchmark for drug-induced virtual cell phenotypes},
+  author  = {Li, Bo and Wang, Qing and Wang, Shihang and Zhang, Bob and Peng, Yuzhong and Zeng, Pinxian and Liu, Chengliang and Tang, Ziyang and Yao, Xiaojun and Deng, Chuxia and Song, Qianqian},
+  journal = {Nature Communications},
   year    = {2026},
-  doi     = {10.64898/2026.04.22.720110},
-  url     = {https://www.biorxiv.org/content/10.64898/2026.04.22.720110v1},
-  note    = {Preprint; accepted in principle at Nature Communications}
+  doi     = {10.1038/s41467-026-80303-3},
+  url     = {https://doi.org/10.1038/s41467-026-80303-3}
 }
 ```
 
