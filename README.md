@@ -17,7 +17,7 @@
 
 <p>
   <a href="https://qsong-github.github.io/MVCBench/"><img src="https://img.shields.io/badge/Project-Website-256A73?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Project website"></a>
-  <a href="https://www.biorxiv.org/content/10.64898/2026.04.22.720110v1"><img src="https://img.shields.io/badge/bioRxiv-Preprint-B31B1B?style=for-the-badge&logo=readthedocs&logoColor=white" alt="bioRxiv preprint"></a>
+  <a href="https://www.nature.com/articles/s41467-026-80303-3"><img src="https://img.shields.io/badge/Nature_Communications-Paper-2B807C?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Nature Communications paper"></a>
   <a href="https://huggingface.co/datasets/Boom5426/MVCBench"><img src="https://img.shields.io/badge/%F0%9F%A4%97-Hugging_Face_Data-FFD21E?style=for-the-badge&labelColor=2F3136" alt="Hugging Face dataset"></a>
 </p>
 
